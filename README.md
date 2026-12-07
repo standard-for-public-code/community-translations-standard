@@ -100,6 +100,9 @@ Use `./script/serve.sh` to serve.
 
 Use `./script/pdf.sh` to generate pdf.
 
+The partner logos on the Dutch print cover are trademarks and therefore not included in this repository.
+To print with logos, place `BZK-logo.png` and `Developer-Overheid-logo.png` in `nl/assets/logos/` before generating the PDF.
+
 For this, `bundle exec jekyll` needs to work, so `bundler` and `jekyll` need to be installed.
 
 Also some other software is needed. Please check out https://github.com/standard-for-public-code/standard-for-public-code/blob/develop/docs/printing.md for instructions.
