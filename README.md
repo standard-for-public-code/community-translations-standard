@@ -76,8 +76,8 @@ That way it will benefit more people and you can get help from a community that 
 
 #### Foreword
 
-The [foreword.md](https://github.com/standard-for-public-code/standard-for-public-code/blob/main/foreword.md) gives context about the concept of Public Code.
-The foreword may be translated or even customized for a locale's context.
+[foreword.md](https://github.com/publiccodenet/standard/blob/main/foreword.md) gives context about the concept of Public Code.
+The foreword may be translated or even customized for a specific context.
 
 ### Review of a translation
 
