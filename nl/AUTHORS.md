@@ -43,5 +43,6 @@ translation-title: Nederlandse vertaling van de Standaard voor Publieke Code
 * Eva van Sloten, Opensourcewerken
 * Jacco Brouwer
 * Johan Groenen, Code for NL
+* Elena Findley-de Regt, ICATT-INFO
 * Maurice Hendriks, Ministerie van Volksgezondheid, Welzijn en Sport
 * Tom Ootes, Developer Overheid
