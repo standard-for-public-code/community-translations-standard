@@ -3,6 +3,7 @@
 <!-- SPDX-FileCopyrightText: 2025-2026 Standard for Public Code Authors, https://www.standardforpubliccode.org/AUTHORS; 2021-2024 The Foundation for Public Code <info@publiccode.net>, https://www.standardforpubliccode.org/AUTHORS -->
 
 This is a repository for translations of the [Standard for Public Code](https://www.standardforpubliccode.org/).
+The Dutch translation in [nl](nl/index.md) is maintained in the [Code for NL fork](https://github.com/codefornl/community-translations-standard) and regularly synced to this repository.
 
 [![pages-build-deployment](https://github.com/standard-for-public-code/community-translations-standard/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/standard-for-public-code/community-translations-standard/actions/workflows/pages/pages-build-deployment)
 
