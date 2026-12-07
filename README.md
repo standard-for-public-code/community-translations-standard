@@ -3,9 +3,9 @@
 <!-- SPDX-FileCopyrightText: 2025-2026 Standard for Public Code Authors, https://www.standardforpubliccode.org/AUTHORS; 2021-2024 The Foundation for Public Code <info@publiccode.net>, https://www.standardforpubliccode.org/AUTHORS -->
 
 This is a repository for translations of the [Standard for Public Code](https://www.standardforpubliccode.org/).
-A [Dutch translation](https://github.com/codefornl/community-translations-standard) is hosted separately by CodeforNL.
+The Dutch translation in [nl](nl/index.md) is maintained in the [Code for NL fork](https://github.com/codefornl/community-translations-standard) and regularly synced to this repository.
 
-[![pages-build-deployment](https://github.com/publiccodenet/community-translations-standard/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/publiccodenet/community-translations-standard/actions/workflows/pages/pages-build-deployment)
+[![pages-build-deployment](https://github.com/standard-for-public-code/community-translations-standard/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/standard-for-public-code/community-translations-standard/actions/workflows/pages/pages-build-deployment)
 
 ## Contribute
 
@@ -14,11 +14,13 @@ The Standard for Public Code is [community governed](https://github.com/standard
 Join our [community calls](https://community.standardforpubliccode.org/), come say hello on our [discussion board](https://github.com/standard-for-public-code/standard-for-public-code/discussions), or feel free to leave an issue on any of [our repositories](https://github.com/orgs/standard-for-public-code/repositories).
 
 Anyone may start a translation of the standard.
+
 Please place your translation in a folder named with an [RFC 5646](https://www.rfc-editor.org/info/rfc5646) language code (for example `es` for Spanish or `da` for Danish or `zh_Hant_TW` for Chinese with traditional script for the Taiwan locale).
 
 In order for our scripts that generate PDFs to work as easily as possible, do not translate file names, folder names or the front matter.
 
 You may use `script/new-translation.sh` to get started.
+
 This script copies the English files into the translation folder that you specify.
 
 In the pull request, also remember to update the table in [index.md](index.md) with a link to the translation and which version this is a translation of.
@@ -71,6 +73,7 @@ While standard-print.html and print-cover.html are large files, the only text th
 
 The license does not need to be translated since that is copied from another project.
 If there is a translation available in the target language for it, it *may* be included.
+
 If a translation of the license is not available yet, but you really need it, we encourage you to translate it upstream.
 That way it will benefit more people and you can get help from a community that knows the license well.
 
@@ -93,7 +96,16 @@ Or [join the next community call](https://community.standardforpubliccode.org/) 
 
 ## Preview, build and deploy
 
-We are still figuring out the details this process. Please be patient.
+Use `./script/serve.sh` to serve.
+
+Use `./script/pdf.sh` to generate pdf.
+
+The partner logos on the Dutch print cover are trademarks and therefore not included in this repository.
+To print with logos, place `BZK-logo.png` and `Developer-Overheid-logo.png` in `nl/assets/logos/` before generating the PDF.
+
+For this, `bundle exec jekyll` needs to work, so `bundler` and `jekyll` need to be installed.
+
+Also some other software is needed. Please check out https://github.com/standard-for-public-code/standard-for-public-code/blob/develop/docs/printing.md for instructions.
 
 ## Code of Conduct
 
